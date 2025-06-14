@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="png2icoApp/png2icoApp.csproj" />
+  <Project Path="png2icoUtils/png2icoUtils.csproj" Id="ec503d1d-57b4-410e-a857-2031eb18c90c" />
+</Solution>
